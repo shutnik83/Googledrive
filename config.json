@@ -1,0 +1,25 @@
+{
+  "app": {
+    "maxFileSize": 5368709120,
+    "allowedTypes": [
+      "image/*",
+      "video/*",
+      "audio/*",
+      "application/pdf",
+      "text/*",
+      "application/zip"
+    ],
+    "autoCheckSpace": true,
+    "checkInterval": 300000
+  },
+  "googleConfigs": [
+    {
+      "name": "Аккаунт 1",
+      "configFile": "configs/account1.json"
+    },
+    {
+      "name": "Аккаунт 2", 
+      "configFile": "configs/account2.json"
+    }
+  ]
+}
